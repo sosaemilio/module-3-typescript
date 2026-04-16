@@ -1,0 +1,19 @@
+{
+  "name": "module-3-typescript",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/**"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^29.x.x",
+    "@types/node": "^20.x.x",
+    "eslint": "^10.2.0",
+    "ts-jest": "^29.x.x",
+    "ts-node": "^10.x.x",
+    "typescript": "^5.x.x",
+    "typescript-eslint": "^8.58.2"
+  }
+}
