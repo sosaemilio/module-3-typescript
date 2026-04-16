@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output (standard TypeScript outDir)
+dist/
+build/
+out/
+
+# Compiled JavaScript files 
+# Only use these if you compile .ts to .js in the same folder
+*.js
+*.js.map
+*.d.ts
+# Exception: keep specific config files if they are JS
+!jest.config.js
+
+# Logs and runtime data
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (sensitive data)
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Diagnostic/Testing output
+coverage/
+.nyc_output/
